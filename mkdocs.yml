@@ -1,0 +1,9 @@
+site_name: Flood Operations System
+theme:
+  name: material
+nav:
+  - Home: index.md
+  - Architecture: architecture.md
+docs_dir: docs
+repo_url: https://github.com/ngelalesky/flood-operation-system
+

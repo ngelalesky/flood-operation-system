@@ -1,0 +1,71 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+.ipynb_checkpoints/
+
+# Jupyter Notebook
+*.ipynb_checkpoints
+.profile
+
+# Pytest
+.cache
+
+# mypy
+.mypy_cache/
+.dmypy.json
+
+# IDEs/editors
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Local data
+data/
+
+# MLflow artifacts (local)
+mlruns/
+
+# Prefect ephemeral server
+.prefect/
+
+# Dash artifacts
+__pycache__/
+
